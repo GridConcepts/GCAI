@@ -38,6 +38,15 @@ export function getInsightAuthor(name: string): InsightAuthor {
 /** Keep in sync with Markdown posts under blog/src/content/blog/ */
 export const insightPosts: InsightPost[] = [
   {
+    slug: "ai-for-allied-health-clinics-cutting-no-shows-with-better-reminders",
+    author: "Val Melamed",
+    image: "/insights/media/ai-for-allied-health-clinics-cutting-no-shows-with-better-reminders/no-show-cost-stats.svg",
+    title: "AI for allied health clinics: cutting no-shows with better reminders",
+    description:
+      "A plain-English look at AI for allied health clinics - how automated reminders actually cut no-shows, what still needs a person, and where a clinic owner should start.",
+    dateLabel: "Nov 2026",
+  },
+  {
     slug: "ai-for-real-estate-agents-open-home-follow-ups-and-vendor-reporting",
     author: "Val Melamed",
     image: "/insights/media/ai-for-real-estate-agents-open-home-follow-ups-and-vendor-reporting/market-pressure-stats.svg",
