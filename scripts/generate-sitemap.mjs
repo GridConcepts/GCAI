@@ -12,7 +12,7 @@ const BLOG_DIR = join(ROOT, "blog", "src", "content", "blog");
 const OUT_DIR = join(ROOT, "dist");
 const OUT_FILE = join(OUT_DIR, "sitemap.xml");
 
-// Static app routes (kept in sync with src/app/routes.tsx).
+// Static app routes (kept in sync with src/app/route-config.tsx).
 const staticRoutes = [
   { path: "/", changefreq: "weekly", priority: "1.0" },
   { path: "/state-of-ai-report", changefreq: "monthly", priority: "0.8" },
