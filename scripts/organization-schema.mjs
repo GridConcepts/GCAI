@@ -21,6 +21,7 @@ export const organizationSchema = {
       telephone: "1300 976 425",
       email: "hello@gridconcepts.com.au",
       sameAs: ["https://www.linkedin.com/company/grid-concepts"],
+      hasMap: "https://maps.google.com/maps?cid=18385296537791835311",
       address: {
         "@type": "PostalAddress",
         streetAddress: "Level 2, 1341 Dandenong Rd",
