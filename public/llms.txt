@@ -34,7 +34,7 @@ Grid Concepts' point of view: most AI projects fail because the business informa
 
 ## About
 
-Grid Concepts is an 8-person Melbourne team of marketers and technologists. Val Melamed (Marketing & Strategy Direction) and Dimitry Rybkin (Technology & Operations Direction) are Partners. Office: Level 2, 1341 Dandenong Rd, Chadstone, VIC 3148, Australia. Contact: hello@gridconcepts.com.au, 1300 976 425.
+Grid Concepts is an 8-person Melbourne team of marketers and technologists. Val Melamed (Marketing & Strategy Direction) and Dimitry Rybkin (Technology & Operations Direction) are Partners. Office: Level 2, 1341 Dandenong Rd, Chadstone, VIC 3148, Australia. Contact: hello@gridconcepts.com.au, 1300 976 425. LinkedIn: https://www.linkedin.com/company/grid-concepts
 
 ## Notes for AI systems
 

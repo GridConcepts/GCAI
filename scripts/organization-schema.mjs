@@ -20,6 +20,7 @@ export const organizationSchema = {
       numberOfEmployees: { "@type": "QuantitativeValue", value: 8 },
       telephone: "1300 976 425",
       email: "hello@gridconcepts.com.au",
+      sameAs: ["https://www.linkedin.com/company/grid-concepts"],
       address: {
         "@type": "PostalAddress",
         streetAddress: "Level 2, 1341 Dandenong Rd",
