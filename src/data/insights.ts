@@ -38,6 +38,15 @@ export function getInsightAuthor(name: string): InsightAuthor {
 /** Keep in sync with Markdown posts under blog/src/content/blog/ */
 export const insightPosts: InsightPost[] = [
   {
+    slug: "ai-for-retail-smes-stock-reordering-without-guesswork",
+    author: "Val Melamed",
+    image: "/insights/media/ai-for-retail-smes-stock-reordering-without-guesswork/reorder-guesswork-stats.svg",
+    title: "AI for retail SMEs: stock reordering without guesswork",
+    description:
+      "A plain-English look at AI for retail SMEs - how it actually fixes stock reordering, what the data says guesswork costs, and where a small retailer should start.",
+    dateLabel: "Dec 2026",
+  },
+  {
     slug: "ai-for-allied-health-clinics-cutting-no-shows-with-better-reminders",
     author: "Val Melamed",
     image: "/insights/media/ai-for-allied-health-clinics-cutting-no-shows-with-better-reminders/no-show-cost-stats.svg",
