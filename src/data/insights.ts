@@ -38,6 +38,15 @@ export function getInsightAuthor(name: string): InsightAuthor {
 /** Keep in sync with Markdown posts under blog/src/content/blog/ */
 export const insightPosts: InsightPost[] = [
   {
+    slug: "ai-for-logistics-and-courier-businesses-dispatch-and-eta-updates",
+    author: "Val Melamed",
+    image: "/insights/media/ai-for-logistics-and-courier-businesses-dispatch-and-eta-updates/dispatch-pressure-stats.svg",
+    title: "AI for logistics and courier businesses: dispatch and ETA updates",
+    description:
+      "A plain-English look at AI for logistics and courier businesses - how it actually improves dispatch and ETA updates, what manual check-calls cost, and where to start.",
+    dateLabel: "Dec 2026",
+  },
+  {
     slug: "ai-for-retail-smes-stock-reordering-without-guesswork",
     author: "Val Melamed",
     image: "/insights/media/ai-for-retail-smes-stock-reordering-without-guesswork/reorder-guesswork-stats.svg",
