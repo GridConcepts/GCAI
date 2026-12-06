@@ -89,11 +89,11 @@ function StateOfAiTeaser() {
               The AI boom is moving from chatbots to digital workers. Our plain-English report shows why reliable data, connected systems, practical governance, and prepared people are the difference between experimentation and results.
             </p>
             <div className="mt-8 max-w-[530px] border-l-2 border-[#92ad39]/60 pl-4">
-              <p className={`${sans} text-[10px] font-semibold tracking-[.16em] text-[#b4cc66]`}>UPDATED 29 NOV 2026</p>
+              <p className={`${sans} text-[10px] font-semibold tracking-[.16em] text-[#b4cc66]`}>UPDATED 6 DEC 2026</p>
               <ul className={`${sans} mt-3 space-y-2 text-[12px] leading-5 text-[#c8d3d0]`}>
-                <li>+ Added the Victorian state election result: the Coalition won on 28 November, with Jess Wilson set to become Premier.</li>
-                <li>+ Added a timeline of 2026 Victorian AI policy milestones, from the AI Mission Statement to the election.</li>
-                <li>+ Added two new Victorian sources, taking the report to 42 cited sources.</li>
+                <li>+ Added a new chart comparing Victorian small business interest in AI with actual use.</li>
+                <li>+ Added RMIT's finding that small businesses need implementation support, not just awareness.</li>
+                <li>+ Added NAB's August 2026 SME survey figure and two new sources, taking the report to 44 cited sources.</li>
               </ul>
             </div>
             <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
