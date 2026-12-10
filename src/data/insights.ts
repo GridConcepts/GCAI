@@ -38,6 +38,15 @@ export function getInsightAuthor(name: string): InsightAuthor {
 /** Keep in sync with Markdown posts under blog/src/content/blog/ */
 export const insightPosts: InsightPost[] = [
   {
+    slug: "ai-for-hair-and-beauty-salons-fixing-no-shows-and-rebooking",
+    author: "Val Melamed",
+    image: "/insights/media/ai-for-hair-and-beauty-salons-fixing-no-shows-and-rebooking/no-show-rebooking-stats.svg",
+    title: "AI for hair and beauty salons: fixing no-shows and rebooking",
+    description:
+      "A plain-English look at AI for hair and beauty salons - how it actually cuts no-shows and lifts rebooking rates, what Australian salon data says it costs, and where to start.",
+    dateLabel: "Dec 2026",
+  },
+  {
     slug: "ai-for-building-and-construction-tracking-variations-and-defects",
     author: "Val Melamed",
     image: "/insights/media/ai-for-building-and-construction-tracking-variations-and-defects/variations-defects-cost-stats.svg",

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" role="img" aria-labelledby="t2 d2" font-family="Inter, Segoe UI, Arial, sans-serif">
+<title id="t2">Where a lost rebooking actually starts, and what changes</title>
+<desc id="d2">A flow diagram comparing a client who finishes a service with no prompt to rebook, leading to a chair that sits empty or a client who goes elsewhere weeks later, against a client who is prompted to rebook before leaving and reminded automatically closer to the date, leading to the slot staying filled or a lapsed client getting a nudge.</desc>
+<rect width="900" height="400" fill="#f9faf5" stroke="#d8ded0"/>
+<text x="40" y="38" font-family="Lora, Georgia, serif" font-size="22" font-weight="600" fill="#1d2720">Where a lost rebooking actually starts</text>
+<text x="40" y="60" font-size="13" fill="#657067">Same appointment, two different paths from checkout to the next visit</text>
+
+<text x="40" y="92" font-size="12.5" fill="#8a6a42" font-weight="700">TODAY</text>
+<rect x="40" y="100" width="230" height="70" fill="#ffffff" stroke="#d8ded0" stroke-width="1"/>
+<text x="155" y="130" text-anchor="middle" font-size="13" fill="#1d2720">Client finishes the</text>
+<text x="155" y="148" text-anchor="middle" font-size="13" fill="#1d2720">service and pays</text>
+
+<rect x="335" y="100" width="230" height="70" fill="#ffffff" stroke="#d8ded0" stroke-width="1"/>
+<text x="450" y="130" text-anchor="middle" font-size="13" fill="#1d2720">No prompt to rebook -</text>
+<text x="450" y="148" text-anchor="middle" font-size="13" fill="#1d2720">up to them to remember</text>
+
+<rect x="630" y="100" width="230" height="70" fill="#faf3ea" stroke="#c8a27a" stroke-width="1.5"/>
+<text x="745" y="130" text-anchor="middle" font-size="13" fill="#1d2720" font-weight="600">Chair sits empty, or</text>
+<text x="745" y="148" text-anchor="middle" font-size="13" fill="#1d2720" font-weight="600">client books elsewhere</text>
+
+<line x1="270" y1="135" x2="333" y2="135" stroke="#c8a27a" stroke-width="2"/>
+<path d="M 333 135 L 323 130 L 323 140 Z" fill="#c8a27a"/>
+<line x1="565" y1="135" x2="628" y2="135" stroke="#c8a27a" stroke-width="2"/>
+<path d="M 628 135 L 618 130 L 618 140 Z" fill="#c8a27a"/>
+
+<text x="40" y="232" font-size="12.5" fill="#53661c" font-weight="700">WITH AUTOMATED REBOOKING</text>
+<rect x="40" y="240" width="230" height="70" fill="#ffffff" stroke="#d8ded0" stroke-width="1"/>
+<text x="155" y="270" text-anchor="middle" font-size="13" fill="#1d2720">Client finishes the</text>
+<text x="155" y="288" text-anchor="middle" font-size="13" fill="#1d2720">service and pays</text>
+
+<rect x="335" y="240" width="230" height="70" fill="#ffffff" stroke="#d8ded0" stroke-width="1"/>
+<text x="450" y="270" text-anchor="middle" font-size="13" fill="#1d2720">Prompted to rebook</text>
+<text x="450" y="288" text-anchor="middle" font-size="13" fill="#1d2720">before leaving the chair</text>
+
+<rect x="630" y="240" width="230" height="70" fill="#f1f6e6" stroke="#92ad39" stroke-width="1.5"/>
+<text x="745" y="270" text-anchor="middle" font-size="13" fill="#1d2720" font-weight="600">Slot stays filled, lapsed</text>
+<text x="745" y="288" text-anchor="middle" font-size="13" fill="#1d2720" font-weight="600">clients get a reminder</text>
+
+<line x1="270" y1="275" x2="333" y2="275" stroke="#92ad39" stroke-width="2"/>
+<path d="M 333 275 L 323 270 L 323 280 Z" fill="#92ad39"/>
+<line x1="565" y1="275" x2="628" y2="275" stroke="#92ad39" stroke-width="2"/>
+<path d="M 628 275 L 618 270 L 618 280 Z" fill="#92ad39"/>
+
+<text x="40" y="360" font-size="11" fill="#657067">The service is the same either way - only whether the next visit gets booked before the client walks out changes.</text>
+</svg>

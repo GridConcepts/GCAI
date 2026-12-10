@@ -39,7 +39,7 @@ Persona and gap sourcing: `positioning-cross-examination-and-wedge-translations.
 | AI for retail SMEs: stock reordering without guesswork | Mark | published | Retail vertical; concrete task (reordering) rather than "inventory management" abstraction. |
 | AI for logistics and courier businesses: dispatch and ETA updates | Mark | published | Low-competition vertical; task-level language (dispatch, ETAs) matches his search behaviour. |
 | AI for building and construction: tracking variations and defects | Mark | published | Construction vertical distinct from the trades piece; names variations/defects, a known admin headache. |
-| AI for hair and beauty salons: fixing no-shows and rebooking | Mark | pending | Small-footprint vertical with a clear, searchable pain point (no-shows, rebooking). |
+| AI for hair and beauty salons: fixing no-shows and rebooking | Mark | published | Small-footprint vertical with a clear, searchable pain point (no-shows, rebooking). |
 | AI for veterinary clinics: reminders and after-hours triage | Mark | pending | Vertical with genuine after-hours urgency, echoes the answering-service piece from a new angle. |
 | AI for cafes and restaurants: online orders and supplier reconciliation | Mark | pending | Hospitality vertical; names two concrete admin tasks instead of "AI for restaurants" generically. |
 | AI for cleaning and facilities businesses: job scheduling and quality checks | Mark | pending | Low-competition vertical; scheduling and QA are his actual daily friction points. |
