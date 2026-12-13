@@ -38,6 +38,15 @@ export function getInsightAuthor(name: string): InsightAuthor {
 /** Keep in sync with Markdown posts under blog/src/content/blog/ */
 export const insightPosts: InsightPost[] = [
   {
+    slug: "ai-for-veterinary-clinics-reminders-and-after-hours-triage",
+    author: "Val Melamed",
+    image: "/insights/media/ai-for-veterinary-clinics-reminders-and-after-hours-triage/no-show-cost-stats.svg",
+    title: "AI for veterinary clinics: reminders and after-hours triage",
+    description:
+      "A plain-English look at AI for veterinary clinics - how it actually cuts no-shows with better reminders, what after-hours triage calls really need, and where a clinic owner should start.",
+    dateLabel: "Dec 2026",
+  },
+  {
     slug: "ai-for-hair-and-beauty-salons-fixing-no-shows-and-rebooking",
     author: "Val Melamed",
     image: "/insights/media/ai-for-hair-and-beauty-salons-fixing-no-shows-and-rebooking/no-show-rebooking-stats.svg",
