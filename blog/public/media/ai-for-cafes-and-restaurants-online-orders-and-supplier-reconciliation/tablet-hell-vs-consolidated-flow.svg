@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" role="img" aria-labelledby="t2 d2" font-family="Inter, Segoe UI, Arial, sans-serif">
+<title id="t2">Tablet hell versus one consolidated order feed</title>
+<desc id="d2">A flow diagram comparing orders arriving on separate Uber Eats, DoorDash and website tablets, staff re-keying each one into the POS by hand while watching three screens, leading to a missed order or a sold-out item still selling and an apology call, against every platform's orders routing into one feed with one ticket queue on the kitchen display and POS, leading to price and sold-out changes pushing to every platform at once.</desc>
+<rect width="900" height="400" fill="#f9faf5" stroke="#d8ded0"/>
+<text x="40" y="38" font-family="Lora, Georgia, serif" font-size="22" font-weight="600" fill="#1d2720">Tablet hell, or one ticket queue</text>
+<text x="40" y="60" font-size="13" fill="#657067">Same orders, two different paths from the platform to the kitchen</text>
+
+<text x="40" y="92" font-size="12.5" fill="#8a6a42" font-weight="700">TODAY</text>
+<rect x="40" y="100" width="230" height="70" fill="#ffffff" stroke="#d8ded0" stroke-width="1"/>
+<text x="155" y="126" text-anchor="middle" font-size="13" fill="#1d2720">Orders land on Uber Eats,</text>
+<text x="155" y="144" text-anchor="middle" font-size="13" fill="#1d2720">DoorDash and the website -</text>
+<text x="155" y="162" text-anchor="middle" font-size="13" fill="#1d2720">each on its own tablet</text>
+
+<rect x="335" y="100" width="230" height="70" fill="#ffffff" stroke="#d8ded0" stroke-width="1"/>
+<text x="450" y="130" text-anchor="middle" font-size="13" fill="#1d2720">Staff re-key each order into</text>
+<text x="450" y="148" text-anchor="middle" font-size="13" fill="#1d2720">the POS, watching three</text>
+<text x="450" y="166" text-anchor="middle" font-size="13" fill="#1d2720">screens at once</text>
+
+<rect x="630" y="100" width="230" height="70" fill="#faf3ea" stroke="#c8a27a" stroke-width="1.5"/>
+<text x="745" y="130" text-anchor="middle" font-size="13" fill="#1d2720" font-weight="600">A missed order, or a sold-out</text>
+<text x="745" y="148" text-anchor="middle" font-size="13" fill="#1d2720" font-weight="600">item still sells - then the</text>
+<text x="745" y="166" text-anchor="middle" font-size="13" fill="#1d2720" font-weight="600">apology call</text>
+
+<line x1="270" y1="135" x2="333" y2="135" stroke="#c8a27a" stroke-width="2"/>
+<path d="M 333 135 L 323 130 L 323 140 Z" fill="#c8a27a"/>
+<line x1="565" y1="135" x2="628" y2="135" stroke="#c8a27a" stroke-width="2"/>
+<path d="M 628 135 L 618 130 L 618 140 Z" fill="#c8a27a"/>
+
+<text x="40" y="232" font-size="12.5" fill="#53661c" font-weight="700">WITH ONE FEED</text>
+<rect x="40" y="240" width="230" height="70" fill="#ffffff" stroke="#d8ded0" stroke-width="1"/>
+<text x="155" y="266" text-anchor="middle" font-size="13" fill="#1d2720">Every platform's orders</text>
+<text x="155" y="284" text-anchor="middle" font-size="13" fill="#1d2720">route into one feed, no</text>
+<text x="155" y="302" text-anchor="middle" font-size="13" fill="#1d2720">re-keying</text>
+
+<rect x="335" y="240" width="230" height="70" fill="#ffffff" stroke="#d8ded0" stroke-width="1"/>
+<text x="450" y="266" text-anchor="middle" font-size="13" fill="#1d2720">Kitchen display and POS</text>
+<text x="450" y="284" text-anchor="middle" font-size="13" fill="#1d2720">show one ticket queue,</text>
+<text x="450" y="302" text-anchor="middle" font-size="13" fill="#1d2720">whatever the source</text>
+
+<rect x="630" y="240" width="230" height="70" fill="#f1f6e6" stroke="#92ad39" stroke-width="1.5"/>
+<text x="745" y="266" text-anchor="middle" font-size="13" fill="#1d2720" font-weight="600">Price and sold-out changes</text>
+<text x="745" y="284" text-anchor="middle" font-size="13" fill="#1d2720" font-weight="600">push to every platform at</text>
+<text x="745" y="302" text-anchor="middle" font-size="13" fill="#1d2720" font-weight="600">once</text>
+
+<line x1="270" y1="275" x2="333" y2="275" stroke="#92ad39" stroke-width="2"/>
+<path d="M 333 275 L 323 270 L 323 280 Z" fill="#92ad39"/>
+<line x1="565" y1="275" x2="628" y2="275" stroke="#92ad39" stroke-width="2"/>
+<path d="M 628 275 L 618 270 L 618 280 Z" fill="#92ad39"/>
+
+<text x="40" y="360" font-size="11" fill="#657067">The orders are the same either way - only whether they arrive on three tablets or one ticket queue changes.</text>
+</svg>

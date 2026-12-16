@@ -38,6 +38,15 @@ export function getInsightAuthor(name: string): InsightAuthor {
 /** Keep in sync with Markdown posts under blog/src/content/blog/ */
 export const insightPosts: InsightPost[] = [
   {
+    slug: "ai-for-cafes-and-restaurants-online-orders-and-supplier-reconciliation",
+    author: "Val Melamed",
+    image: "/insights/media/ai-for-cafes-and-restaurants-online-orders-and-supplier-reconciliation/cafe-restaurant-pressure-stats.svg",
+    title: "AI for cafes and restaurants: online orders and supplier reconciliation",
+    description:
+      "A plain-English look at AI for cafes and restaurants - how it actually fixes tablet hell from multiple delivery apps and catches supplier invoice errors, what still needs a person, and where to start.",
+    dateLabel: "Dec 2026",
+  },
+  {
     slug: "ai-for-veterinary-clinics-reminders-and-after-hours-triage",
     author: "Val Melamed",
     image: "/insights/media/ai-for-veterinary-clinics-reminders-and-after-hours-triage/no-show-cost-stats.svg",
