@@ -38,6 +38,15 @@ export function getInsightAuthor(name: string): InsightAuthor {
 /** Keep in sync with Markdown posts under blog/src/content/blog/ */
 export const insightPosts: InsightPost[] = [
   {
+    slug: "ai-for-cleaning-and-facilities-businesses-job-scheduling-and-quality-checks",
+    author: "Val Melamed",
+    image: "/insights/media/ai-for-cleaning-and-facilities-businesses-job-scheduling-and-quality-checks/scheduling-quality-stats.svg",
+    title: "AI for cleaning and facilities businesses: job scheduling and quality checks",
+    description:
+      "A plain-English look at AI for cleaning and facilities businesses - how it actually fixes job scheduling and catches quality-check misses, what Australian cleaning industry data says it costs, and where to start.",
+    dateLabel: "Dec 2026",
+  },
+  {
     slug: "ai-for-cafes-and-restaurants-online-orders-and-supplier-reconciliation",
     author: "Val Melamed",
     image: "/insights/media/ai-for-cafes-and-restaurants-online-orders-and-supplier-reconciliation/cafe-restaurant-pressure-stats.svg",
