@@ -89,11 +89,11 @@ function StateOfAiTeaser() {
               The AI boom is moving from chatbots to digital workers. Our plain-English report shows why reliable data, connected systems, practical governance, and prepared people are the difference between experimentation and results.
             </p>
             <div className="mt-8 max-w-[530px] border-l-2 border-[#92ad39]/60 pl-4">
-              <p className={`${sans} text-[10px] font-semibold tracking-[.16em] text-[#b4cc66]`}>UPDATED 13 DEC 2026</p>
+              <p className={`${sans} text-[10px] font-semibold tracking-[.16em] text-[#b4cc66]`}>UPDATED 20 DEC 2026</p>
               <ul className={`${sans} mt-3 space-y-2 text-[12px] leading-5 text-[#c8d3d0]`}>
-                <li>+ Added a new chart showing how many Australian SMEs use AI, plan to, or have not started (NAB).</li>
-                <li>+ Added the latest Victoria-specific government adoption figure, with a note on how old it is.</li>
-                <li>+ Noted Victoria University's January 2027 Applied AI course round and added two new sources, taking the report to 46.</li>
+                <li>+ Added a new chart showing Victorian data centres growing from about 40 to more than 50 in a year.</li>
+                <li>+ Added RMIT's November 2026 finding that data centre planning and security oversight is lagging a $25 billion pipeline.</li>
+                <li>+ Added two new RMIT sources, taking the report to 48.</li>
               </ul>
             </div>
             <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
