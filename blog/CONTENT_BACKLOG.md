@@ -43,7 +43,7 @@ Persona and gap sourcing: `positioning-cross-examination-and-wedge-translations.
 | AI for veterinary clinics: reminders and after-hours triage | Mark | published | Vertical with genuine after-hours urgency, echoes the answering-service piece from a new angle. |
 | AI for cafes and restaurants: online orders and supplier reconciliation | Mark | published | Hospitality vertical; names two concrete admin tasks instead of "AI for restaurants" generically. |
 | AI for cleaning and facilities businesses: job scheduling and quality checks | Mark | published | Low-competition vertical; scheduling and QA are his actual daily friction points. |
-| AI for landscaping and garden businesses: seasonal job scheduling | Mark | pending | Seasonal-demand vertical; concrete scheduling pain, not "automation" abstractly. |
+| AI for landscaping and garden businesses: seasonal job scheduling | Mark | published | Seasonal-demand vertical; concrete scheduling pain, not "automation" abstractly. |
 | AI for pest control businesses: recurring service reminders | Mark | pending | Recurring-revenue vertical; reminders directly protect repeat bookings. |
 | AI for plumbers: triaging emergency calls after hours | Mark | pending | Narrower cut of the trades/answering-service angle for a single, high-search trade. |
 | AI for electricians: generating compliance certificates faster | Mark | pending | Names a specific paperwork task (compliance certificates) unique to the trade. |

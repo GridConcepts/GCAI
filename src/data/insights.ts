@@ -38,6 +38,15 @@ export function getInsightAuthor(name: string): InsightAuthor {
 /** Keep in sync with Markdown posts under blog/src/content/blog/ */
 export const insightPosts: InsightPost[] = [
   {
+    slug: "ai-for-landscaping-and-garden-businesses-seasonal-job-scheduling",
+    author: "Val Melamed",
+    image: "/insights/media/ai-for-landscaping-and-garden-businesses-seasonal-job-scheduling/seasonal-scheduling-stats.svg",
+    title: "AI for landscaping and garden businesses: seasonal job scheduling",
+    description:
+      "A plain-English look at AI for landscaping and garden businesses - how it actually fixes seasonal job scheduling, rain-day rebooking and casual crew hours, what Australian industry data says, and where to start.",
+    dateLabel: "Dec 2026",
+  },
+  {
     slug: "ai-for-cleaning-and-facilities-businesses-job-scheduling-and-quality-checks",
     author: "Val Melamed",
     image: "/insights/media/ai-for-cleaning-and-facilities-businesses-job-scheduling-and-quality-checks/scheduling-quality-stats.svg",
