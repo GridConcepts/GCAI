@@ -1,4 +1,16 @@
 @custom-variant dark (&:is(.dark *));
+@custom-variant festive (&:is(.festive *));
+
+/* Festive homepage lights (src/app/components/festive.tsx) */
+@media (prefers-reduced-motion: no-preference) {
+  .festive .festive-glow {
+    animation: festive-glow 3s ease-in-out infinite alternate;
+  }
+}
+@keyframes festive-glow {
+  from { opacity: .06; }
+  to { opacity: .34; }
+}
 
 :root {
   --font-size: 16px;
