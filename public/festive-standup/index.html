@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>The Festive Stand-Up · GridConcepts</title>
+  <meta name="theme-color" content="#09282b">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230e3737'/%3E%3Cpath fill='%23ffce7b' d='M16 1Q17 15 31 16Q17 17 16 31Q15 17 1 16Q15 15 16 1'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+  <script src="cast.js" defer></script>
+  <script src="speech.js" defer></script>
+  <script src="players.js" defer></script>
+  <script src="band.js" defer></script>
+  <script src="show.js" defer></script>
+</head>
+<body>
+<svg class="library" width="0" height="0" aria-hidden="true"><defs>
+  <path id="diamond" d="M0-10Q1-1 8 0Q1 1 0 10Q-1 1-8 0Q-1-1 0-10"/>
+  <path id="playIcon" d="M5 4q0-2 2-1l14 8q1.5 1 0 2L7 21q-2 1-2-1Z"/>
+  <path id="stopIcon" d="M5 4h14q1 0 1 1v14q0 1-1 1H5q-1 0-1-1V5q0-1 1-1"/>
+  <path id="closeIcon" d="m6 6 12 12M6 18 18 6"/>
+  <path id="danceIcon" d="M9 17V5l12-3v13M9 9l12-3M9 17a3.5 2.7 0 1 1-7 0 3.5 2.7 0 0 1 7 0Zm12-2a3.5 2.7 0 1 1-7 0 3.5 2.7 0 0 1 7 0Z"/>
+</defs></svg>
+<main id="show">
+  <div class="venue" aria-hidden="true">
+    <div class="backwall"></div><div class="drapes left"></div><div class="drapes right"></div>
+    <div id="glints"></div>
+    <div id="spot"></div>
+    <div class="floor"></div>
+    <div class="apron"></div>
+    <svg id="festoon" width="100%" height="100%"></svg>
+    <div class="texture"></div>
+  </div>
+  <header>
+    <button class="round" id="info" aria-label="About the show" title="About the show">
+      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 17v-6h-2m0 6h4"/><circle cx="12" cy="7" r=".8" fill="currentColor"/></svg>
+    </button>
+    <button class="round" id="sound" aria-label="Mute sound" aria-pressed="true" title="Mute sound">
+      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9h4l5-4v14l-5-4H3Z"/><path class="on" d="M15.5 8.7a5 5 0 0 1 0 6.6M18.5 5.5a9 9 0 0 1 0 13"/><path class="off" d="m16 9 6 6m0-6-6 6"/></svg>
+    </button>
+  </header>
+  <section class="bill">
+    <div class="presenter"><i></i>GridConcepts presents<i></i></div>
+    <h1>The Festive <em>Stand-Up</em></h1>
+    <div id="encore" hidden>
+      <p>Wishing you a happy <em>festive season</em></p>
+      <img src="logo.svg" alt="GridConcepts">
+      <div id="next-show" class="presenter"><i></i>Choose your next show<i></i></div>
+    </div>
+    <div class="topics" role="group" aria-label="Topic">
+      <button data-topic="wish" aria-pressed="true"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11v10h16V11M2 7h20v4H2ZM12 7v14M12 7C3 9 3 0 8 2q2 0 4 5C21 9 21 0 16 2q-2 0-4 5Z"/></svg><span>Festive <span>wishes</span></span></button>
+      <button data-topic="year" aria-pressed="false"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4m8-4v4M8 14h2m4 0h2m-8 3h2"/></svg><span>2026 <span>in review</span></span></button>
+      <button data-topic="ai" aria-pressed="false"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 4Q11 13 19 13Q11 14 10 22Q9 14 1 13Q9 12 10 4ZM19 1v7m-3.5-3.5h7"/></svg><span>Thoughts <span>on AI</span></span></button>
+    </div>
+  </section>
+  <section id="caption" aria-live="polite" aria-atomic="true">
+    <p id="speaker" hidden></p>
+    <p id="line">Tap a teammate for a wish. Yes, both Igors are real.</p>
+  </section>
+  <div id="cast" role="group" aria-label="Choose a teammate to hear a line"></div>
+  <div class="controls">
+    <nav id="console" aria-label="Show controls">
+      <button class="primary" id="tour"><svg class="icon solid" viewBox="0 0 24 24" aria-hidden="true"><use href="#playIcon"/></svg><span>Play the show</span></button>
+      <button id="party" aria-pressed="false"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#danceIcon"/></svg><span>Dance party</span></button>
+      <button id="cheer"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m2 22 5-15 10 10Z M5 13l6 6M13 8q6-1 5-6m-3 9q5-4 7-1M10 5l-1-3m11 12 2 2"/></svg><span>Ho ho ho!</span></button>
+      <button id="mix" aria-label="Music and dance moves" title="Music and dance moves" aria-haspopup="dialog"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h4m4 0h10M3 17h10m4 0h4"/><circle cx="9" cy="7" r="2.5"/><circle cx="15" cy="17" r="2.5"/></svg></button>
+    </nav>
+    <div id="strip" hidden>
+      <button id="previous" aria-label="Previous speaker">‹</button>
+      <span id="position"></span>
+      <button id="forward" aria-label="Next speaker">›</button>
+    </div>
+  </div>
+  <div id="confetti" aria-hidden="true"></div>
+  <dialog id="credits" aria-labelledby="creditsTitle">
+    <button class="close" aria-label="Close"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#closeIcon"/></svg></button>
+    <h2 id="creditsTitle">Behind the show</h2>
+    <p>Eight teammates. Three topics. Two takes each. Pick someone again after their line for a second joke, or tap them mid-sentence for a festive interruption.</p>
+    <p>Play the show to hear the whole team. Choose a track and a dance move with the mixer.</p>
+    <p class="note">The jokes are fictional and the voices are synthetic. No actual Igors were merged in the making of this show.</p>
+    <p class="note">Voices created with ElevenLabs and supplied by GridConcepts.</p>
+  </dialog>
+  <dialog id="mixer" aria-labelledby="mixTitle">
+    <button class="close" aria-label="Close"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#closeIcon"/></svg></button>
+    <h2 id="mixTitle">Music &amp; moves</h2>
+    <fieldset id="tracks"><legend>Pick a tune</legend></fieldset>
+    <fieldset id="steps"><legend>Choreography</legend></fieldset>
+    <button class="primary" id="startDance">Start dancing</button>
+  </dialog>
+</main>
+</body>
+</html>
