@@ -38,6 +38,15 @@ export function getInsightAuthor(name: string): InsightAuthor {
 /** Keep in sync with Markdown posts under blog/src/content/blog/ */
 export const insightPosts: InsightPost[] = [
   {
+    slug: "ai-for-pest-control-businesses-recurring-service-reminders",
+    author: "Val Melamed",
+    image: "/insights/media/ai-for-pest-control-businesses-recurring-service-reminders/recurring-revenue-stats.svg",
+    title: "AI for pest control businesses: recurring service reminders",
+    description:
+      "A plain-English look at AI for pest control businesses - how it actually protects recurring service reminders like termite warranty inspections and quarterly treatments, what the churn and compliance data says, and where to start.",
+    dateLabel: "Dec 2026",
+  },
+  {
     slug: "ai-for-landscaping-and-garden-businesses-seasonal-job-scheduling",
     author: "Val Melamed",
     image: "/insights/media/ai-for-landscaping-and-garden-businesses-seasonal-job-scheduling/seasonal-scheduling-stats.svg",
