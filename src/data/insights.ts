@@ -38,6 +38,15 @@ export function getInsightAuthor(name: string): InsightAuthor {
 /** Keep in sync with Markdown posts under blog/src/content/blog/ */
 export const insightPosts: InsightPost[] = [
   {
+    slug: "ai-for-plumbers-triaging-emergency-calls-after-hours",
+    author: "Val Melamed",
+    image: "/insights/media/ai-for-plumbers-triaging-emergency-calls-after-hours/call-pressure-stats.svg",
+    title: "AI for plumbers: triaging emergency calls after hours",
+    description:
+      "A plain-English look at AI for plumbers - how it actually sorts a genuine burst-pipe emergency from a call that can wait until business hours, what the after-hours call data says, and where to start.",
+    dateLabel: "Dec 2026",
+  },
+  {
     slug: "ai-for-pest-control-businesses-recurring-service-reminders",
     author: "Val Melamed",
     image: "/insights/media/ai-for-pest-control-businesses-recurring-service-reminders/recurring-revenue-stats.svg",
