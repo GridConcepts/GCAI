@@ -38,6 +38,15 @@ export function getInsightAuthor(name: string): InsightAuthor {
 /** Keep in sync with Markdown posts under blog/src/content/blog/ */
 export const insightPosts: InsightPost[] = [
   {
+    slug: "ai-for-electricians-generating-compliance-certificates",
+    author: "Val Melamed",
+    image: "/insights/media/ai-for-electricians-generating-compliance-certificates/certificate-paperwork-stats.svg",
+    title: "AI for electricians: generating compliance certificates faster",
+    description:
+      "A plain-English look at AI for electricians - how it actually speeds up generating compliance certificates like Victoria's Certificate of Electrical Safety, what the paperwork rules require, and where to start.",
+    dateLabel: "Dec 2026",
+  },
+  {
     slug: "ai-for-plumbers-triaging-emergency-calls-after-hours",
     author: "Val Melamed",
     image: "/insights/media/ai-for-plumbers-triaging-emergency-calls-after-hours/call-pressure-stats.svg",
