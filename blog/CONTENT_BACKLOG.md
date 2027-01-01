@@ -47,7 +47,7 @@ Persona and gap sourcing: `positioning-cross-examination-and-wedge-translations.
 | AI for pest control businesses: recurring service reminders | Mark | published | Recurring-revenue vertical; reminders directly protect repeat bookings. |
 | AI for plumbers: triaging emergency calls after hours | Mark | published | Narrower cut of the trades/answering-service angle for a single, high-search trade. |
 | AI for electricians: generating compliance certificates faster | Mark | published | Names a specific paperwork task (compliance certificates) unique to the trade. |
-| AI for mechanics and auto repair shops: bookings and parts ordering | Mark | pending | Vertical with two distinct, searchable admin tasks (bookings, parts ordering). |
+| AI for mechanics and auto repair shops: bookings and parts ordering | Mark | published | Vertical with two distinct, searchable admin tasks (bookings, parts ordering). |
 | AI for dental practices: patient recall and billing follow-up | Mark | pending | Healthcare-adjacent vertical; recall and billing are concrete, revenue-linked tasks. |
 | AI for physiotherapy clinics: treatment notes and rebooking | Mark | pending | Allied-health vertical; names the admin load (notes, rebooking) that eats clinician time. |
 | AI for childcare centres: enrolment and compliance paperwork | Mark | pending | Highly regulated vertical; enrolment/compliance paperwork is a real, searchable burden. |

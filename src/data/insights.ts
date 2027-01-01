@@ -38,6 +38,15 @@ export function getInsightAuthor(name: string): InsightAuthor {
 /** Keep in sync with Markdown posts under blog/src/content/blog/ */
 export const insightPosts: InsightPost[] = [
   {
+    slug: "ai-for-mechanics-bookings-and-parts-ordering",
+    author: "Val Melamed",
+    image: "/insights/media/ai-for-mechanics-bookings-and-parts-ordering/workshop-capacity-stats.svg",
+    title: "AI for mechanics and auto repair shops: bookings and parts ordering",
+    description:
+      "A plain-English look at AI for mechanics and auto repair shops - how it actually fixes bay bookings and parts ordering, what the delay data says, and where a workshop should start.",
+    dateLabel: "Jan 2027",
+  },
+  {
     slug: "ai-for-electricians-generating-compliance-certificates",
     author: "Val Melamed",
     image: "/insights/media/ai-for-electricians-generating-compliance-certificates/certificate-paperwork-stats.svg",
